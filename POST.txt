@@ -1,0 +1,20 @@
+docker pull anilkumarbh/abh-json:1.0
+  docker run -d --name mubro -p 4002:3000 anilkumarbh/abh-json:1.0
+  backend:Docker destop.
+  Postmann:My collection , new request .
+  POST: localhost:4002/posts
+
+  id=1{
+  
+}
+
+Browesr:  localhost:4002/posts
+  POST: add info
+{
+    "id": 2,
+    "title":"broooooooooo",
+    "body":"noooooooooo",
+    "username":102
+}.GET 
+
+      Change ; PUT : localhost:4002/posts/2
